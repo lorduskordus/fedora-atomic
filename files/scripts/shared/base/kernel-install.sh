@@ -80,9 +80,4 @@ install () {
     build-initramfs
 }
 
-if [[ "${IMAGE_NAME}" == *"next"* ]]; then
-    install "main"
-    exit 0
-fi
-
 install "coreos-stable"
