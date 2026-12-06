@@ -11,6 +11,7 @@ repos:
   cleanup: true
   files:
     - https://pkgs.tailscale.com/stable/fedora/tailscale.repo
+    - https://brave-browser-rpm-release.s3.brave.com/brave-browser.repo
   copr:
     - alternateved/eza
 install:
@@ -33,3 +34,5 @@ install:
 
     - nm-connection-editor-desktop
     - tailscale
+
+    - brave-browser
