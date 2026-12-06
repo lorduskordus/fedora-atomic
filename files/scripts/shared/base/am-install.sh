@@ -254,7 +254,7 @@ install() {
   setup-completion
   setup-auto-updates
 
-  replace-wget
+  # replace-wget
   disable-notifications
 }
 
