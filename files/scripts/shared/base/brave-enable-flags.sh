@@ -29,7 +29,7 @@ fi
 
 if grep -qF "$ORIGINAL_STR" "$BRAVE_WRAPPER"; then
     echo "- Found correct string in the wrapper. Replacing..."
-    sed -i "s:$ORIGINAL_STR:$NEW_STR:" "$BRAVE_WRAPPER"; then
+    sed -i "s:$ORIGINAL_STR:$NEW_STR:" "$BRAVE_WRAPPER";
 elif grep -qF "$NEW_STR" "$BRAVE_WRAPPER"; then
     echo "- The wrapper already contains the correct string. Skipping."
     exit 0
