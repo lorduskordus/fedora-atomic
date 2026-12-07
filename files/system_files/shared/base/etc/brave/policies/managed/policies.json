@@ -17,6 +17,6 @@
   "AutofillAddressEnabled": false,
   "AutofillCreditCardEnabled": false,
   "// TranslateEnabled": false,
-  "DnsOverHttpsMode": "secure",
+  "// DnsOverHttpsMode": "secure",
   "DnsOverHttpsTemplates": "https://dns.adguard-dns.com/dns-query"
 }
