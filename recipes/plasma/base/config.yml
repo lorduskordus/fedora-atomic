@@ -1,0 +1,5 @@
+modules:
+
+  - from-file: plasma/base/config/dnf.yml
+  - from-file: plasma/base/config/files.yml
+  - from-file: plasma/base/config/scripts.yml

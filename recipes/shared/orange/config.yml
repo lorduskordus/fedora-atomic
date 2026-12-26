@@ -1,0 +1,6 @@
+modules:
+
+  - from-file: shared/base/config.yml
+
+  - from-file: shared/orange/config/justfiles.yml
+  - from-file: shared/orange/config/scripts.yml

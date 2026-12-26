@@ -1,10 +1,10 @@
 <div align="center">
-    <img src="assets/fedora-transparent.svg" width="150" title="Fedora logo">
+    <img src="assets/ChaOS.svg" width="512" title="ChaOS Logo">
     <h1>
-        Fedora Atomic
+        ChaOS
         <br>
-        <a href="https://github.com/lorduskordus/fedora-atomic/actions/workflows/build-all.yml">
-            <img src="https://github.com/lorduskordus/fedora-atomic/actions/workflows/build-all.yml/badge.svg" alt="build-all">
+        <a href="https://github.com/lorduskordus/ChaOS/actions/workflows/build-all.yml">
+            <img src="https://github.com/lorduskordus/ChaOS/actions/workflows/build-all.yml/badge.svg" alt="build-all">
         </a>
     </h1>
     <h3>

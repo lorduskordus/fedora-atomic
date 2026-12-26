@@ -1,0 +1,10 @@
+name: chaos-orange-plasma
+description: Customized Fedora KDE Plasma Atomic
+
+base-image: ghcr.io/ublue-os/kinoite-main
+image-version: 45
+
+modules:
+
+  - from-file: shared/orange/config.yml
+  - from-file: plasma/orange/config.yml

@@ -1,0 +1,6 @@
+type: script
+scripts:
+  - shared/green/intel-fix-sound-popping.sh
+  - shared/green/flatpak-nvidia-runtime-sync.sh
+  - shared/green/just-local.sh
+  - shared/green/containers-add-wrappers.sh

@@ -8,18 +8,18 @@ on:
         type: string
 
 jobs:
-  lenovo:
-    name: Lenovo
+  orange:
+    name: ChaOS Orange
     uses: ./.github/workflows/template-build-image.yml
     secrets: inherit
     with:
-      pretty_name: "Lenovo"
-      recipe: ${{ inputs.desktop }}/lenovo/recipe.yml
+      pretty_name: "ChaOS Orange"
+      recipe: ${{ inputs.desktop }}/orange/recipe.yml
 
-  next-nvidia:
-    name: Next
+  green-nvidia:
+    name: ChaOS Green
     uses: ./.github/workflows/template-build-image.yml
     secrets: inherit
     with:
-      pretty_name: "Next (NVIDIA)"
-      recipe: ${{ inputs.desktop }}/next/recipe.yml
+      pretty_name: "ChaOS Green (NVIDIA)"
+      recipe: ${{ inputs.desktop }}/green/recipe.yml

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="atomic" x1="70" y1="50" x2="440" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7DF9FF"></stop>
+      <stop offset=".5" stop-color="#6366F1"></stop>
+      <stop offset="1" stop-color="#C026D3"></stop>
+    </linearGradient>
+  </defs>
+
+  <!-- Interconnected orbital paths -->
+  <g fill="none" stroke="url(#atomic)" stroke-width="23" stroke-linecap="round">
+    <ellipse cx="256" cy="256" rx="211" ry="78" transform="rotate(0 256 256)"></ellipse>
+    <ellipse cx="256" cy="256" rx="211" ry="78" transform="rotate(60 256 256)"></ellipse>
+    <ellipse cx="256" cy="256" rx="211" ry="78" transform="rotate(120 256 256)"></ellipse>
+  </g>
+
+  <!-- Integrated electron nodes -->
+  <g fill="url(#atomic)">
+    <circle cx="45" cy="256" r="22"></circle>
+    <circle cx="361.5" cy="73" r="22"></circle>
+    <circle cx="361.5" cy="439" r="22"></circle>
+  </g>
+
+  <!-- Central nucleus -->
+  <path d="
+    M256 151
+    L347 203
+    L347 309
+    L256 361
+    L165 309
+    L165 203 Z" fill="url(#atomic)"></path>
+
+  <!-- Geometric inner core -->
+  <path d="
+    M256 196
+    L308 226
+    L308 286
+    L256 316
+    L204 286
+    L204 226 Z" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linejoin="round"></path>
+
+  <path d="
+    M256 224
+    L284 240
+    L284 272
+    L256 288
+    L228 272
+    L228 240 Z" fill="#FFFFFF"></path>
+</svg>

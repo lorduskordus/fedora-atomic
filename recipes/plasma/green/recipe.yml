@@ -1,0 +1,13 @@
+name: chaos-green-plasma-nvidia
+description: Customized Fedora KDE Plasma Atomic
+
+base-image: ghcr.io/ublue-os/kinoite-main
+image-version: 45
+
+modules:
+
+  - from-file: shared/green/config.yml
+  - from-file: plasma/green/config.yml
+
+  # Temporarily install COSMIC DE
+  - from-file: cosmic/base/config.yml

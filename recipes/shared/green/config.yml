@@ -1,0 +1,9 @@
+modules:
+
+  - from-file: shared/base/config.yml
+
+  - from-file: shared/green/config/dnf.yml
+  - from-file: shared/green/config/files.yml
+  - from-file: shared/green/config/justfiles.yml
+  - from-file: shared/green/config/services.yml
+  - from-file: shared/green/config/scripts.yml

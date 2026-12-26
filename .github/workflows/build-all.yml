@@ -21,7 +21,7 @@ jobs:
     uses: ./.github/workflows/build-cosmic.yml
     secrets: inherit
 
-  kde:
-    name: KDE
-    uses: ./.github/workflows/build-kde.yml
+  plasma:
+    name: KDE Plasma
+    uses: ./.github/workflows/build-plasma.yml
     secrets: inherit
